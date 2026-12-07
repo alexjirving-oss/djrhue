@@ -23,6 +23,18 @@ const credits = [
     detail: 'Featured artist',
   },
   {
+    venue: 'Club 77 · Malta',
+    detail: 'International club appearance',
+  },
+  {
+    venue: 'Surfside · Malta',
+    detail: 'International club appearance',
+  },
+  {
+    venue: 'Qube · Malta',
+    detail: 'International club appearance',
+  },
+  {
     venue: 'Manoel Island · Malta',
     detail: 'Filmed DJ sessions / international content',
   },
@@ -47,8 +59,9 @@ export function Proof() {
           <p className="section-copy">
             DJ RHUE has performed at St Paul&apos;s Carnival in Bristol, guest
             sessions on SWU.FM, Rinse FM and Laid Blak Radio, and international
-            sets in Malta including Manoel Island. Bookings span UK clubs,
-            festivals and private events across Bristol, London and nationwide.
+            appearances in Malta including Club 77, Surfside, Qube and Manoel
+            Island. Bookings span UK clubs, festivals and private events across
+            Bristol, London and nationwide.
           </p>
         </motion.div>
 

@@ -4,6 +4,46 @@ import { motionTransition, viewportOnce } from '../lib/motion'
 
 const shots = [
   {
+    src: '/photos/perf-club.jpg',
+    alt: 'DJ RHUE live club performance — professional weekend photographer set',
+    wide: false,
+  },
+  {
+    src: '/photos/perf-surfside.jpg',
+    alt: 'DJ RHUE at Surfside Malta with live percussion — international beach club set',
+    wide: false,
+  },
+  {
+    src: '/photos/perf-club77.jpg',
+    alt: 'DJ RHUE performing at Club 77 Malta — international club booking',
+    wide: false,
+  },
+  {
+    src: '/photos/perf-qube.jpg',
+    alt: 'DJ RHUE at Qube Malta — international Afrobeats and Dancehall set',
+    wide: true,
+  },
+  {
+    src: '/photos/perf-four-aces.jpg',
+    alt: 'DJ RHUE live performance at Four Aces — club booth energy',
+    wide: false,
+  },
+  {
+    src: '/photos/perf-radio.jpg',
+    alt: 'DJ RHUE radio session performance — guest mix and studio energy',
+    wide: false,
+  },
+  {
+    src: '/photos/press-front-action.jpg',
+    alt: 'DJ RHUE press action shot on the decks — Caribbean and Urban DJ',
+    wide: false,
+  },
+  {
+    src: '/photos/press-side-shot.jpg',
+    alt: 'DJ RHUE side press portrait — Bristol Caribbean and Urban DJ',
+    wide: false,
+  },
+  {
     src: '/photos/perf-trinidad.jpg',
     alt: 'DJ RHUE on the decks at St Paul\'s Carnival Bristol — Trinidad & Tobago flag, outdoor carnival stage',
     wide: false,
@@ -56,6 +96,11 @@ const shots = [
   {
     src: '/photos/perf-white-close.jpg',
     alt: 'DJ RHUE close-up mixing a live Afrobeats and Dancehall set — club booth performance',
+    wide: false,
+  },
+  {
+    src: '/photos/press-full-body.jpg',
+    alt: 'DJ RHUE full-body press portrait — Bristol Caribbean and Urban DJ',
     wide: false,
   },
 ]

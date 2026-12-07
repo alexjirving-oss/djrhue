@@ -25,6 +25,7 @@ dist-ssr
 
 # Source media (optimized copies live in /public)
 media-pack/
+_incoming/
 public/images/
 preview-*.png
 

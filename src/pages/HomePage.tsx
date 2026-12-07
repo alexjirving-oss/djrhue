@@ -12,6 +12,9 @@ const credits = [
   { name: 'SWU.FM', detail: 'Guest DJ · radio sessions', href: MIXCLOUD },
   { name: 'Rinse FM', detail: 'Guest mix · radio session', href: MIXCLOUD },
   { name: 'Laid Blak Radio', detail: 'Featured artist' },
+  { name: 'Club 77', detail: 'Malta' },
+  { name: 'Surfside', detail: 'Malta' },
+  { name: 'Qube', detail: 'Malta' },
   { name: 'Manoel Island', detail: 'Malta sessions' },
   { name: 'UK clubs & festivals', detail: 'Live sets' },
 ]
@@ -31,7 +34,7 @@ const destinations = [
     eyebrow: 'The frames',
     label: 'Gallery',
     copy: 'Live photos from the floor',
-    image: '/photos/perf-malta.jpg',
+    image: '/photos/perf-surfside.jpg',
   },
   {
     to: '/services',
@@ -54,7 +57,7 @@ const destinations = [
     eyebrow: 'Behind the decks',
     label: 'About',
     copy: 'Meet DJ RHUE',
-    image: '/photos/press-side.jpg',
+    image: '/photos/press-front-action.jpg',
   },
   {
     to: '/rates',
@@ -154,7 +157,7 @@ export function HomePage() {
             >
               <div className="home-proof__ledger-head">
                 <p>Selected credits</p>
-                <span>06 entries</span>
+                <span>{String(credits.length).padStart(2, '0')} entries</span>
               </div>
               <ol>
                 {credits.map((credit, index) => {
@@ -198,13 +201,13 @@ export function HomePage() {
               transition={motionTransition({ duration: 0.65, delay: 0.12 })}
             >
               <img
-                src="/photos/perf-manoel.jpg"
-                alt="DJ RHUE performing beside the water at Manoel Island, Malta"
+                src="/photos/perf-surfside.jpg"
+                alt="DJ RHUE performing at Surfside Malta with live percussion"
                 loading="lazy"
               />
               <figcaption>
                 <span>International sessions</span>
-                <strong>Manoel Island · Malta</strong>
+                <strong>Surfside · Malta</strong>
               </figcaption>
             </motion.figure>
           </div>
