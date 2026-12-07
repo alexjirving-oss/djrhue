@@ -61,15 +61,12 @@ export function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={motionTransition({ duration: 0.75, delay: 0.28, ease: [0.22, 1, 0.36, 1] })}
         >
-          <Link className="btn btn-primary" to="/book">
+          <Link className="btn btn-primary" to="/room">
+            See The Room
+          </Link>
+          <Link className="btn btn-ghost" to="/book">
             Book DJ RHUE
           </Link>
-          <Link className="btn btn-ghost" to="/listen">
-            Listen
-          </Link>
-          <a className="btn btn-ghost" href="/docs/DJ_RHUE_EPK_2026.1.pdf" target="_blank" rel="noreferrer">
-            Download EPK
-          </a>
         </motion.div>
       </div>
     </section>

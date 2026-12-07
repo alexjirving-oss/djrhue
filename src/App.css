@@ -148,7 +148,7 @@
   position: relative;
   min-height: 100svh;
   display: grid;
-  align-items: end;
+  align-items: start;
   overflow: hidden;
   isolation: isolate;
 }
@@ -180,7 +180,7 @@
 .hero-content {
   width: min(1120px, calc(100% - 2.5rem));
   margin: 0 auto;
-  padding: 7.5rem 0 5rem;
+  padding: 5.5rem 0 3.5rem;
 }
 
 .hero-brand {
@@ -2020,7 +2020,7 @@
   }
 
   .hero-content {
-    padding: 5.75rem 0 2.75rem;
+    padding: 4.85rem 0 2.5rem;
   }
 
   .hero-brand {
@@ -2032,7 +2032,7 @@
 @media (max-width: 640px) {
   .hero-content {
     width: min(1120px, calc(100% - 1.5rem));
-    padding: 5.35rem 0 2.35rem;
+    padding: 4.55rem 0 2.1rem;
   }
 
   .hero-actions {

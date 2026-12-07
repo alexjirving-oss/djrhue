@@ -104,6 +104,13 @@ const destinations = [
     copy: '2026 performance rates',
   },
   {
+    to: '/room',
+    slug: 'room',
+    eyebrow: 'Guides',
+    label: 'The Room',
+    copy: 'Tips, FAQs and booking prep',
+  },
+  {
     to: '/book',
     slug: 'book',
     eyebrow: 'Enquiry',
@@ -396,7 +403,7 @@ export function HomePage() {
               </p>
               <div>
                 <h2 id="home-explore-title">Next steps.</h2>
-                <p>Listen to mixes, view media, check rates or send a booking enquiry.</p>
+                <p>Browse The Room, listen to mixes, check rates, or send a booking enquiry.</p>
               </div>
             </motion.header>
 
@@ -433,6 +440,41 @@ export function HomePage() {
           </div>
         </section>
 
+        <section className="home-book" aria-labelledby="home-book-title">
+          <div className="container home-book__inner">
+            <motion.div
+              className="home-book__copy"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={viewportOnce(0.2)}
+              transition={motionTransition({ duration: 0.65 })}
+            >
+              <p className="home-kicker">
+                <span>05</span> Bookings
+              </p>
+              <h2 id="home-book-title">
+                Book
+                <span>DJ RHUE.</span>
+              </h2>
+              <p>
+                Ready to lock a date? Send the event details and we will come
+                back with availability, rates and the next steps. Prefer to get
+                prepared first? Open The Room for guides and booking tips.
+              </p>
+              <div className="home-book__actions">
+                <Link className="btn btn-primary" to="/book">
+                  Book DJ RHUE
+                </Link>
+                <Link className="btn btn-ghost" to="/room">
+                  See The Room
+                </Link>
+                <Link className="btn btn-ghost" to="/rates">
+                  View rates
+                </Link>
+              </div>
+            </motion.div>
+          </div>
+        </section>
       </div>
     </main>
   )
