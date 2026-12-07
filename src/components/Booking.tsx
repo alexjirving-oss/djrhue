@@ -166,7 +166,7 @@ export function Booking() {
           </div>
 
           <div className="booking-qr">
-            <img src="/brand/qr.png" alt="QR code — scan to open djrhue.com booking" />
+            <img src="/brand/qr.png" alt="QR code — scan to open djrhue.com" />
             <div>
               <strong>Scan to book online</strong>
               <p>

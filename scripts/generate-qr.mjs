@@ -4,14 +4,40 @@ import { fileURLToPath } from 'node:url'
 import QRCode from 'qrcode'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
-const outPath = join(__dirname, '../public/brand/qr.png')
-const url = 'https://djrhue.com/#book'
+const brandDir = join(__dirname, '../public/brand')
+const url = 'https://djrhue.com'
 
-await QRCode.toFile(outPath, url, {
+const webPath = join(brandDir, 'qr.png')
+const printPath = join(brandDir, 'qr-print.png')
+const svgPath = join(brandDir, 'qr.svg')
+
+const colors = { dark: '#0d0d0d', light: '#ffffff' }
+
+await QRCode.toFile(webPath, url, {
   type: 'png',
-  width: 512,
+  width: 1024,
   margin: 2,
-  color: { dark: '#0d0d0d', light: '#f5f5f5' },
+  errorCorrectionLevel: 'H',
+  color: colors,
 })
 
-console.log(`QR code written to ${outPath} (${url})`)
+await QRCode.toFile(printPath, url, {
+  type: 'png',
+  width: 2400,
+  margin: 4,
+  errorCorrectionLevel: 'H',
+  color: colors,
+})
+
+const svg = await QRCode.toString(url, {
+  type: 'svg',
+  margin: 4,
+  errorCorrectionLevel: 'H',
+  color: colors,
+})
+writeFileSync(svgPath, svg)
+
+console.log(`QR → ${url}`)
+console.log(`  web   ${webPath}`)
+console.log(`  print ${printPath}`)
+console.log(`  svg   ${svgPath}`)
