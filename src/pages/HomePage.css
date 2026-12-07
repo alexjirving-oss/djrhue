@@ -3,7 +3,7 @@
   overflow: clip;
   padding-bottom: clamp(4rem, 9vw, 7rem);
   background:
-    radial-gradient(circle at 82% 34%, rgba(244, 210, 46, 0.05), transparent 28rem),
+    radial-gradient(circle at 82% 34%, rgba(240, 180, 0, 0.05), transparent 28rem),
     var(--black);
 }
 
@@ -15,7 +15,7 @@
 
 .home-collab {
   background:
-    linear-gradient(180deg, rgba(244, 210, 46, 0.04), transparent 40%),
+    linear-gradient(180deg, rgba(240, 180, 0, 0.04), transparent 40%),
     var(--black);
 }
 
@@ -172,15 +172,15 @@
 
 .home-malta {
   background:
-    radial-gradient(circle at 12% 20%, rgba(244, 210, 46, 0.06), transparent 24rem),
+    radial-gradient(circle at 12% 20%, rgba(240, 180, 0, 0.06), transparent 24rem),
     var(--black);
 }
 
 .home-book {
   padding: clamp(4.5rem, 9vw, 7rem) 0 clamp(5.5rem, 11vw, 8.5rem);
-  border-top: 1px solid rgba(244, 210, 46, 0.18);
+  border-top: 1px solid rgba(240, 180, 0, 0.18);
   background:
-    linear-gradient(180deg, rgba(244, 210, 46, 0.05), transparent 55%),
+    linear-gradient(180deg, rgba(240, 180, 0, 0.05), transparent 55%),
     var(--black);
 }
 
@@ -285,7 +285,7 @@
   display: inline-grid;
   width: 2rem;
   height: 2rem;
-  border: 1px solid rgba(244, 210, 46, 0.5);
+  border: 1px solid rgba(240, 180, 0, 0.5);
   place-items: center;
   color: var(--white);
   letter-spacing: 0;
@@ -296,7 +296,7 @@
   position: relative;
   padding: clamp(4.5rem, 10vw, 8rem) 0 clamp(5rem, 11vw, 8.5rem);
   background:
-    linear-gradient(180deg, rgba(244, 210, 46, 0.025), transparent 24rem),
+    linear-gradient(180deg, rgba(240, 180, 0, 0.025), transparent 24rem),
     var(--black);
 }
 
@@ -306,11 +306,11 @@
   right: -8rem;
   width: 30rem;
   height: 30rem;
-  border: 1px solid rgba(244, 210, 46, 0.08);
+  border: 1px solid rgba(240, 180, 0, 0.08);
   border-radius: 50%;
   box-shadow:
-    0 0 0 4rem rgba(244, 210, 46, 0.02),
-    0 0 0 8rem rgba(244, 210, 46, 0.015);
+    0 0 0 4rem rgba(240, 180, 0, 0.02),
+    0 0 0 8rem rgba(240, 180, 0, 0.015);
   content: '';
   pointer-events: none;
 }
@@ -353,7 +353,7 @@
   z-index: 2;
   overflow: hidden;
   margin: clamp(2.75rem, 7vw, 5.5rem) 0 clamp(2.5rem, 6vw, 4.5rem);
-  border-block: 1px solid rgba(244, 210, 46, 0.35);
+  border-block: 1px solid rgba(240, 180, 0, 0.35);
   background: #121212;
   color: var(--gold);
 }
@@ -491,7 +491,7 @@
 .home-proof__ledger {
   grid-column: 8 / -1;
   grid-row: 1 / span 2;
-  border-top: 1px solid rgba(244, 210, 46, 0.6);
+  border-top: 1px solid rgba(240, 180, 0, 0.6);
 }
 
 .home-proof__ledger-head {
@@ -539,7 +539,7 @@
 
 .home-proof__ledger li > a:hover {
   padding-inline: 0.65rem;
-  background: rgba(244, 210, 46, 0.06);
+  background: rgba(240, 180, 0, 0.06);
 }
 
 .home-proof__ledger li > a:focus-visible {
@@ -548,7 +548,7 @@
 }
 
 .home-proof__number {
-  color: rgba(244, 210, 46, 0.68);
+  color: rgba(240, 180, 0, 0.68);
   font-family: var(--font-display);
   font-size: 0.68rem;
   font-weight: 700;
@@ -632,9 +632,9 @@
 .home-explore {
   position: relative;
   padding: clamp(4.5rem, 9vw, 7rem) 0 clamp(5.5rem, 11vw, 8rem);
-  border-top: 1px solid rgba(244, 210, 46, 0.12);
+  border-top: 1px solid rgba(240, 180, 0, 0.12);
   background:
-    radial-gradient(circle at 12% 12%, rgba(244, 210, 46, 0.09), transparent 24rem),
+    radial-gradient(circle at 12% 12%, rgba(240, 180, 0, 0.09), transparent 24rem),
     #101010;
 }
 
@@ -669,12 +669,12 @@
 .home-bento {
   display: grid;
   margin-top: clamp(2.25rem, 5vw, 4rem);
-  border: 1px solid rgba(244, 210, 46, 0.24);
+  border: 1px solid rgba(240, 180, 0, 0.24);
   grid-template-columns: repeat(12, minmax(0, 1fr));
   grid-auto-flow: dense;
   grid-auto-rows: clamp(7.6rem, 10vw, 9rem);
   gap: 1px;
-  background: rgba(244, 210, 46, 0.24);
+  background: rgba(240, 180, 0, 0.24);
 }
 
 .home-bento__cell {
@@ -891,8 +891,8 @@
       -45deg,
       transparent,
       transparent 9px,
-      rgba(244, 210, 46, 0.035) 9px,
-      rgba(244, 210, 46, 0.035) 10px
+      rgba(240, 180, 0, 0.035) 9px,
+      rgba(240, 180, 0, 0.035) 10px
     ),
     #141414;
 }
