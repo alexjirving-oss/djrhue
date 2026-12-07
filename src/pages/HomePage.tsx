@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { Hero } from '../components/Hero'
@@ -113,6 +114,25 @@ const destinations = [
 ]
 
 export function HomePage() {
+  const [collabIndex, setCollabIndex] = useState(0)
+  const activeCollab = collaborators[collabIndex]
+
+  useEffect(() => {
+    const timer = window.setInterval(() => {
+      setCollabIndex((current) => (current + 1) % collaborators.length)
+    }, 5500)
+    return () => window.clearInterval(timer)
+  }, [])
+
+  const goCollab = (direction: -1 | 1) => {
+    setCollabIndex((current) => {
+      const next = current + direction
+      if (next < 0) return collaborators.length - 1
+      if (next >= collaborators.length) return 0
+      return next
+    })
+  }
+
   return (
     <main>
       <Hero />
@@ -142,24 +162,70 @@ export function HomePage() {
               </div>
             </motion.header>
 
-            <div className="home-collab__grid">
-              {collaborators.map((person, index) => (
-                <motion.figure
-                  key={person.name}
-                  className="home-collab__card"
-                  initial={{ opacity: 0, y: 22 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={viewportOnce(0.15)}
-                  transition={motionTransition({ duration: 0.65, delay: index * 0.08 })}
+            <motion.div
+              className="home-collab__carousel"
+              initial={{ opacity: 0, y: 22 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={viewportOnce(0.15)}
+              transition={motionTransition({ duration: 0.65 })}
+            >
+              <div className="home-collab__stage" aria-live="polite">
+                {collaborators.map((person, index) => (
+                  <figure
+                    key={person.name}
+                    className={`home-collab__slide${index === collabIndex ? ' is-active' : ''}`}
+                    aria-hidden={index !== collabIndex}
+                  >
+                    <img
+                      src={person.image}
+                      alt={person.alt}
+                      loading={index === 0 ? 'eager' : 'lazy'}
+                    />
+                    <figcaption>
+                      <strong>{person.name}</strong>
+                      <span>{person.detail}</span>
+                    </figcaption>
+                  </figure>
+                ))}
+              </div>
+
+              <div className="home-collab__controls">
+                <button
+                  type="button"
+                  className="home-collab__nav"
+                  onClick={() => goCollab(-1)}
+                  aria-label="Previous collaboration"
                 >
-                  <img src={person.image} alt={person.alt} loading="lazy" />
-                  <figcaption>
-                    <strong>{person.name}</strong>
-                    <span>{person.detail}</span>
-                  </figcaption>
-                </motion.figure>
-              ))}
-            </div>
+                  ←
+                </button>
+                <div className="home-collab__dots" role="tablist" aria-label="Collaboration slides">
+                  {collaborators.map((person, index) => (
+                    <button
+                      key={person.name}
+                      type="button"
+                      role="tab"
+                      aria-selected={index === collabIndex}
+                      aria-label={`${person.name} slide`}
+                      className={`home-collab__dot${index === collabIndex ? ' is-active' : ''}`}
+                      onClick={() => setCollabIndex(index)}
+                    />
+                  ))}
+                </div>
+                <button
+                  type="button"
+                  className="home-collab__nav"
+                  onClick={() => goCollab(1)}
+                  aria-label="Next collaboration"
+                >
+                  →
+                </button>
+              </div>
+
+              <p className="home-collab__status">
+                {String(collabIndex + 1).padStart(2, '0')} /{' '}
+                {String(collaborators.length).padStart(2, '0')} · {activeCollab.name}
+              </p>
+            </motion.div>
           </div>
         </section>
 
