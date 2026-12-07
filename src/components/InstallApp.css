@@ -2,9 +2,9 @@
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  border-block: 1px solid rgba(244, 210, 46), 0.2);
+  border-block: 1px solid rgba(244, 210, 46, 0.2);
   background:
-    radial-gradient(circle at 12% 50%, rgba(244, 210, 46), 0.18), transparent 18rem),
+    radial-gradient(circle at 12% 50%, rgba(244, 210, 46, 0.18), transparent 18rem),
     linear-gradient(105deg, #15130d, #0d0d0d 48%, #121212);
 }
 
@@ -41,7 +41,7 @@
   top: 50%;
   right: 12%;
   content: 'APP';
-  color: rgba(244, 210, 46), 0.055);
+  color: rgba(244, 210, 46, 0.055);
   font-family: var(--font-display);
   font-size: clamp(8rem, 18vw, 14rem);
   font-weight: 800;
@@ -59,7 +59,7 @@
   height: 3px;
   background: var(--gold);
   content: '';
-  box-shadow: 0 0 24px rgba(244, 210, 46), 0.45);
+  box-shadow: 0 0 24px rgba(244, 210, 46, 0.45);
 }
 
 .install-promo__icon {
@@ -75,7 +75,7 @@
 .install-promo__icon::before {
   position: absolute;
   inset: -0.45rem;
-  border: 1px solid rgba(244, 210, 46), 0.3);
+  border: 1px solid rgba(244, 210, 46, 0.3);
   border-radius: 26%;
   content: '';
   transform: rotate(8deg);
@@ -90,7 +90,7 @@
   border: 2px solid #17130a;
   border-radius: 50%;
   background: var(--gold);
-  box-shadow: 0 0 16px rgba(244, 210, 46), 0.7);
+  box-shadow: 0 0 16px rgba(244, 210, 46, 0.7);
   content: '';
 }
 
@@ -98,12 +98,12 @@
   position: relative;
   width: 100%;
   height: 100%;
-  border: 1px solid rgba(244, 210, 46), 0.42);
+  border: 1px solid rgba(244, 210, 46, 0.42);
   border-radius: 22%;
   object-fit: cover;
   box-shadow:
     0 18px 36px rgba(0, 0, 0, 0.42),
-    0 0 28px rgba(244, 210, 46), 0.12);
+    0 0 28px rgba(244, 210, 46, 0.12);
 }
 
 .install-promo__copy {
@@ -130,7 +130,7 @@
   display: inline-grid;
   width: 1.75rem;
   height: 1.75rem;
-  border: 1px solid rgba(244, 210, 46), 0.48);
+  border: 1px solid rgba(244, 210, 46, 0.48);
   place-items: center;
   color: var(--white);
   letter-spacing: 0;
@@ -278,17 +278,17 @@
     max(1.25rem, calc(env(safe-area-inset-bottom) + 0.9rem));
   margin-inline: auto;
   overflow-y: auto;
-  border: 1px solid rgba(244, 210, 46), 0.34);
+  border: 1px solid rgba(244, 210, 46, 0.34);
   border-bottom: 0;
   border-radius: 1.35rem 1.35rem 0 0;
   outline: none;
   background:
-    radial-gradient(circle at 15% 0, rgba(244, 210, 46), 0.16), transparent 16rem),
+    radial-gradient(circle at 15% 0, rgba(244, 210, 46, 0.16), transparent 16rem),
     linear-gradient(145deg, rgba(32, 29, 21, 0.99), rgba(13, 13, 13, 0.995) 58%);
   box-shadow: 0 -24px 70px rgba(0, 0, 0, 0.56);
   overscroll-behavior: contain;
   scrollbar-width: thin;
-  scrollbar-color: rgba(244, 210, 46), 0.5) transparent;
+  scrollbar-color: rgba(244, 210, 46, 0.5) transparent;
   touch-action: pan-y;
   animation: install-dialog-rise 240ms var(--ease);
 }
@@ -331,7 +331,7 @@
 }
 
 .install-dialog__close:hover {
-  border-color: rgba(244, 210, 46), 0.62);
+  border-color: rgba(244, 210, 46, 0.62);
   color: var(--gold);
 }
 
@@ -374,8 +374,8 @@
   display: grid;
   padding: 0.8rem;
   margin-top: 1rem;
-  border: 1px solid rgba(244, 210, 46), 0.34);
-  background: rgba(244, 210, 46), 0.075);
+  border: 1px solid rgba(244, 210, 46, 0.34);
+  background: rgba(244, 210, 46, 0.075);
   grid-template-columns: 2.45rem minmax(0, 1fr) auto;
   gap: 0.75rem;
   align-items: center;
@@ -385,7 +385,7 @@
   display: grid;
   width: 2.45rem;
   height: 2.45rem;
-  border: 1px solid rgba(244, 210, 46), 0.45);
+  border: 1px solid rgba(244, 210, 46, 0.45);
   border-radius: 0.7rem;
   place-items: center;
   color: var(--gold);
@@ -425,7 +425,7 @@
   display: inline-flex;
   min-height: 2.45rem;
   padding: 0.55rem 0.72rem;
-  border: 1px solid rgba(244, 210, 46), 0.55);
+  border: 1px solid rgba(244, 210, 46, 0.55);
   gap: 0.38rem;
   justify-content: center;
   align-items: center;
@@ -473,10 +473,10 @@
   display: grid;
   width: 2.75rem;
   height: 2.75rem;
-  border: 1px solid rgba(244, 210, 46), 0.34);
+  border: 1px solid rgba(244, 210, 46, 0.34);
   border-radius: 0.75rem;
   place-items: center;
-  background: rgba(244, 210, 46), 0.1);
+  background: rgba(244, 210, 46, 0.1);
   color: var(--gold);
 }
 

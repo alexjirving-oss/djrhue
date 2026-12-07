@@ -47,7 +47,7 @@
   max-height: 3.15rem;
   object-fit: contain;
   display: block;
-  filter: drop-shadow(0 4px 18px rgba(244, 210, 46), 0.25));
+  filter: drop-shadow(0 4px 18px rgba(244, 210, 46, 0.25));
 }
 
 .nav-links {
@@ -81,7 +81,7 @@
 }
 
 .nav-cta:hover {
-  box-shadow: 0 8px 24px rgba(244, 210, 46), 0.28);
+  box-shadow: 0 8px 24px rgba(244, 210, 46, 0.28);
 }
 
 .nav-toggle {
@@ -328,7 +328,7 @@
   position: relative;
   overflow: hidden;
   background:
-    radial-gradient(ellipse 60% 45% at 50% 75%, rgba(244, 210, 46), 0.18), transparent 70%),
+    radial-gradient(ellipse 60% 45% at 50% 75%, rgba(244, 210, 46, 0.18), transparent 70%),
     linear-gradient(180deg, #151515 0%, #0d0d0d 100%);
   border: 1px solid var(--line);
 }
@@ -351,7 +351,7 @@
   margin: 0;
   width: min(44%, 14rem);
   overflow: hidden;
-  border: 1px solid rgba(244, 210, 46), 0.45);
+  border: 1px solid rgba(244, 210, 46, 0.45);
   box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55);
   background: #0d0d0d;
 }
@@ -727,7 +727,7 @@
 /* ========== RATES ========== */
 .rates {
   background:
-    radial-gradient(ellipse 70% 50% at 90% 10%, rgba(244, 210, 46), 0.06), transparent 55%),
+    radial-gradient(ellipse 70% 50% at 90% 10%, rgba(244, 210, 46, 0.06), transparent 55%),
     var(--black);
 }
 
@@ -915,8 +915,8 @@
 }
 
 .terms-doc:hover {
-  border-color: rgba(244, 210, 46), 0.55);
-  background: rgba(244, 210, 46), 0.05);
+  border-color: rgba(244, 210, 46, 0.55);
+  background: rgba(244, 210, 46, 0.05);
 }
 
 .terms-doc h3 {
@@ -969,7 +969,7 @@
   z-index: -1;
   background:
     linear-gradient(180deg, rgba(13, 13, 13, 0.2), rgba(13, 13, 13, 0.88) 70%, #0d0d0d),
-    radial-gradient(ellipse 50% 60% at 80% 40%, rgba(244, 210, 46), 0.16), transparent 60%);
+    radial-gradient(ellipse 50% 60% at 80% 40%, rgba(244, 210, 46, 0.16), transparent 60%);
 }
 
 .booking-banner-copy {
@@ -1055,7 +1055,7 @@
   gap: 0.9rem;
   padding: 1.5rem;
   background:
-    linear-gradient(160deg, rgba(244, 210, 46), 0.06), transparent 45%),
+    linear-gradient(160deg, rgba(244, 210, 46, 0.06), transparent 45%),
     rgba(22, 22, 22, 0.9);
   border: 1px solid var(--line);
 }
@@ -1095,7 +1095,7 @@
 .field select:focus,
 .field textarea:focus {
   border-color: var(--gold);
-  box-shadow: 0 0 0 3px rgba(244, 210, 46), 0.12);
+  box-shadow: 0 0 0 3px rgba(244, 210, 46, 0.12);
 }
 
 .field textarea {
@@ -1177,8 +1177,8 @@
 /* ========== LISTEN ========== */
 .listen {
   background:
-    radial-gradient(ellipse 70% 45% at 85% 0%, rgba(244, 210, 46), 0.08), transparent 55%),
-    radial-gradient(ellipse 50% 40% at 0% 60%, rgba(244, 210, 46), 0.04), transparent 50%),
+    radial-gradient(ellipse 70% 45% at 85% 0%, rgba(244, 210, 46, 0.08), transparent 55%),
+    radial-gradient(ellipse 50% 40% at 0% 60%, rgba(244, 210, 46, 0.04), transparent 50%),
     var(--black);
 }
 
@@ -1252,7 +1252,7 @@
   width: 4.25rem;
   height: 4.25rem;
   border-radius: 999px;
-  border: 1px solid rgba(244, 210, 46), 0.55);
+  border: 1px solid rgba(244, 210, 46, 0.55);
   background: rgba(13, 13, 13, 0.55);
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.45);
   position: relative;
@@ -1282,8 +1282,8 @@
   }
   to {
     transform: scale(1.04);
-    border-color: rgba(244, 210, 46), 0.9);
-    box-shadow: 0 10px 44px rgba(244, 210, 46), 0.2);
+    border-color: rgba(244, 210, 46, 0.9);
+    box-shadow: 0 10px 44px rgba(244, 210, 46, 0.2);
   }
 }
 
@@ -1409,7 +1409,7 @@
 .listen-genre:hover,
 .listen-genre:focus-visible {
   color: var(--gold);
-  border-color: rgba(244, 210, 46), 0.45);
+  border-color: rgba(244, 210, 46, 0.45);
   outline: none;
 }
 
@@ -1426,7 +1426,7 @@
 .listen-player {
   position: relative;
   margin-top: auto;
-  border: 1px solid rgba(244, 210, 46), 0.16);
+  border: 1px solid rgba(244, 210, 46, 0.16);
   background: #0d0d0d;
   overflow: hidden;
   min-height: 60px;
@@ -1522,9 +1522,9 @@
   gap: 1.25rem;
   margin-top: clamp(2.5rem, 6vw, 3.5rem);
   padding: 1.4rem 1.45rem;
-  border: 1px solid rgba(244, 210, 46), 0.28);
+  border: 1px solid rgba(244, 210, 46, 0.28);
   background:
-    linear-gradient(135deg, rgba(244, 210, 46), 0.06), transparent 55%),
+    linear-gradient(135deg, rgba(244, 210, 46, 0.06), transparent 55%),
     rgba(22, 22, 22, 0.7);
 }
 
@@ -1558,7 +1558,7 @@
 /* ========== PROOF ========== */
 .proof {
   background:
-    radial-gradient(ellipse 55% 40% at 10% 20%, rgba(244, 210, 46), 0.07), transparent 55%),
+    radial-gradient(ellipse 55% 40% at 10% 20%, rgba(244, 210, 46, 0.07), transparent 55%),
     var(--black);
 }
 
@@ -1595,7 +1595,7 @@
 }
 
 .proof-badge--link:hover {
-  border-color: rgba(244, 210, 46), 0.45);
+  border-color: rgba(244, 210, 46, 0.45);
   background: rgba(28, 28, 28, 0.85);
 }
 
@@ -1607,8 +1607,8 @@
   gap: 1.2rem;
   margin-top: 2.4rem;
   padding: 1.35rem 1.4rem;
-  border: 1px solid rgba(244, 210, 46), 0.35);
-  background: rgba(244, 210, 46), 0.05);
+  border: 1px solid rgba(244, 210, 46, 0.35);
+  background: rgba(244, 210, 46, 0.05);
 }
 
 .proof-epk h3 {
@@ -1624,7 +1624,7 @@
 
 /* ========== FAQ ========== */
 .faq {
-  background: linear-gradient(180deg, transparent, rgba(244, 210, 46), 0.03) 40%, transparent);
+  background: linear-gradient(180deg, transparent, rgba(244, 210, 46, 0.03) 40%, transparent);
 }
 
 .faq-list {
@@ -1658,7 +1658,7 @@
 
 /* ========== RATES (trimmed) ========== */
 .rate-row.featured {
-  background: rgba(244, 210, 46), 0.04);
+  background: rgba(244, 210, 46, 0.04);
   padding-left: 0.75rem;
   padding-right: 0.75rem;
   margin-inline: -0.75rem;
@@ -2154,7 +2154,7 @@
   gap: 1rem;
   padding: 1.25rem 1.35rem;
   border: 1px solid var(--line);
-  background: linear-gradient(120deg, rgba(244, 210, 46), 0.06), transparent 55%);
+  background: linear-gradient(120deg, rgba(244, 210, 46, 0.06), transparent 55%);
 }
 
 .faq-room-link p {
@@ -2174,8 +2174,8 @@
   padding: clamp(2.5rem, 6vw, 5rem) 0 clamp(3rem, 6vw, 4rem);
   overflow: hidden;
   background:
-    radial-gradient(ellipse 80% 60% at 10% 0%, rgba(244, 210, 46), 0.12), transparent 55%),
-    radial-gradient(ellipse 50% 40% at 90% 20%, rgba(244, 210, 46), 0.08), transparent 50%),
+    radial-gradient(ellipse 80% 60% at 10% 0%, rgba(244, 210, 46, 0.12), transparent 55%),
+    radial-gradient(ellipse 50% 40% at 90% 20%, rgba(244, 210, 46, 0.08), transparent 50%),
     linear-gradient(180deg, #121212 0%, var(--black) 100%);
 }
 
@@ -2219,7 +2219,7 @@
   width: 100%;
   min-height: 3.25rem;
   padding: 0.9rem 1.15rem;
-  border: 1px solid rgba(244, 210, 46), 0.35);
+  border: 1px solid rgba(244, 210, 46, 0.35);
   border-radius: 2px;
   background: rgba(10, 10, 10, 0.72);
   color: var(--white);
@@ -2257,14 +2257,14 @@
 }
 
 .room-suggest button:hover {
-  border-color: rgba(244, 210, 46), 0.45);
+  border-color: rgba(244, 210, 46, 0.45);
   color: var(--gold);
 }
 
 .room-search-hero input {
   min-height: 3.2rem;
   font-size: 1rem;
-  border-color: rgba(244, 210, 46), 0.28);
+  border-color: rgba(244, 210, 46, 0.28);
 }
 
 @media (max-width: 720px) {
@@ -2320,7 +2320,7 @@
 }
 
 .room-section-alt {
-  background: linear-gradient(180deg, rgba(244, 210, 46), 0.03), transparent 70%);
+  background: linear-gradient(180deg, rgba(244, 210, 46, 0.03), transparent 70%);
 }
 
 .room-cat-grid {
@@ -2340,7 +2340,7 @@
 }
 
 .room-cat-card:hover {
-  border-color: rgba(244, 210, 46), 0.45);
+  border-color: rgba(244, 210, 46, 0.45);
   transform: translateY(-2px);
   background: rgba(22, 22, 22, 0.9);
 }
@@ -2422,8 +2422,8 @@
 .room-kind-filters button:hover,
 .room-kind-filters button.active {
   color: var(--gold);
-  border-color: rgba(244, 210, 46), 0.5);
-  background: rgba(244, 210, 46), 0.06);
+  border-color: rgba(244, 210, 46, 0.5);
+  background: rgba(244, 210, 46, 0.06);
 }
 
 .room-browse-count {
@@ -2449,7 +2449,7 @@
 }
 
 .room-card:hover {
-  border-color: rgba(244, 210, 46), 0.45);
+  border-color: rgba(244, 210, 46, 0.45);
   transform: translateY(-2px);
 }
 
@@ -2496,7 +2496,7 @@
 
 .room-cta-band {
   border-top: 1px solid var(--line);
-  background: linear-gradient(90deg, rgba(244, 210, 46), 0.07), transparent 60%);
+  background: linear-gradient(90deg, rgba(244, 210, 46, 0.07), transparent 60%);
 }
 
 .room-cta-inner {
@@ -2510,7 +2510,7 @@
 .room-article-header {
   padding: clamp(4.5rem, 10vw, 6rem) 0 2rem;
   background:
-    radial-gradient(ellipse 70% 50% at 0% 0%, rgba(244, 210, 46), 0.1), transparent 55%),
+    radial-gradient(ellipse 70% 50% at 0% 0%, rgba(244, 210, 46, 0.1), transparent 55%),
     var(--black);
 }
 
@@ -2592,8 +2592,8 @@
 }
 
 .room-answer-room {
-  border-color: rgba(244, 210, 46), 0.35);
-  background: rgba(244, 210, 46), 0.05);
+  border-color: rgba(244, 210, 46, 0.35);
+  background: rgba(244, 210, 46, 0.05);
 }
 
 .room-answer-head {

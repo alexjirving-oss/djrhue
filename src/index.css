@@ -273,7 +273,7 @@ p {
 }
 
 .home-dest-card:hover {
-  border-color: rgba(244, 210, 46), 0.45);
+  border-color: rgba(244, 210, 46, 0.45);
   transform: translateY(-2px);
 }
 
