@@ -29,11 +29,11 @@
 
 .home-collab__header h2,
 .home-malta__header h2 {
-  max-width: 10ch;
+  max-width: 12ch;
   margin-top: 1rem;
-  font-size: clamp(3.2rem, 8vw, 6.5rem);
-  letter-spacing: -0.06em;
-  line-height: 0.82;
+  font-size: clamp(2.6rem, 6.2vw, 4.8rem);
+  letter-spacing: -0.045em;
+  line-height: 0.9;
   text-transform: uppercase;
 }
 
@@ -222,11 +222,11 @@
 }
 
 .home-proof__header h2 {
-  max-width: 8ch;
+  max-width: 9ch;
   margin-top: clamp(1.2rem, 3vw, 2rem);
-  font-size: clamp(4rem, 10vw, 8.5rem);
-  letter-spacing: -0.065em;
-  line-height: 0.78;
+  font-size: clamp(3.2rem, 7.5vw, 6.2rem);
+  letter-spacing: -0.05em;
+  line-height: 0.86;
   text-transform: uppercase;
 }
 
@@ -250,10 +250,9 @@
   z-index: 2;
   overflow: hidden;
   margin: clamp(2.75rem, 7vw, 5.5rem) 0 clamp(2.5rem, 6vw, 4.5rem);
-  border-block: 1px solid #e2aa21;
-  background: var(--gold);
-  color: #0c0c0c;
-  transform: rotate(-0.65deg) scale(1.01);
+  border-block: 1px solid rgba(246, 198, 74, 0.35);
+  background: #121212;
+  color: var(--gold);
 }
 
 .home-marquee__track {
@@ -273,11 +272,11 @@
   display: flex;
   gap: clamp(1.1rem, 3vw, 2.25rem);
   align-items: center;
-  padding: 0.72rem clamp(0.7rem, 1.6vw, 1.25rem);
+  padding: 0.85rem clamp(0.7rem, 1.6vw, 1.25rem);
   font-family: var(--font-display);
-  font-size: clamp(1.35rem, 3.5vw, 2.6rem);
-  font-weight: 800;
-  letter-spacing: -0.025em;
+  font-size: clamp(1rem, 2.2vw, 1.35rem);
+  font-weight: 700;
+  letter-spacing: 0.08em;
   line-height: 1;
   text-transform: uppercase;
   white-space: nowrap;

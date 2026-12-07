@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { Hero } from '../components/Hero'
-import { InstallApp } from '../components/InstallApp'
 import { motionTransition, viewportOnce } from '../lib/motion'
 import './HomePage.css'
 
@@ -67,48 +66,48 @@ const destinations = [
   {
     to: '/listen',
     slug: 'listen',
-    eyebrow: 'Press play',
+    eyebrow: 'Audio',
     label: 'Listen',
-    copy: 'Mixes and genre lanes',
+    copy: 'Mixes by genre',
     image: '/photos/perf-cdj.jpg',
   },
   {
     to: '/gallery',
     slug: 'gallery',
-    eyebrow: 'The frames',
+    eyebrow: 'Media',
     label: 'Gallery',
-    copy: 'Live photos from the floor',
+    copy: 'Live and press photography',
     image: '/photos/perf-club.jpg',
   },
   {
     to: '/services',
     slug: 'services',
-    eyebrow: 'The setup',
+    eyebrow: 'Bookings',
     label: 'Services',
-    copy: 'Clubs, weddings and carnival',
+    copy: 'Clubs, weddings and events',
     image: '/photos/setup-outdoor-dusk.jpg',
   },
   {
     to: '/about',
     slug: 'about',
-    eyebrow: 'Behind the decks',
+    eyebrow: 'Profile',
     label: 'About',
-    copy: 'Meet DJ RHUE',
+    copy: 'Biography and experience',
     image: '/photos/press-side-shot.jpg',
   },
   {
     to: '/rates',
     slug: 'rates',
-    eyebrow: 'Straight up',
+    eyebrow: 'Fees',
     label: 'Rates',
-    copy: '2026 performance fees',
+    copy: '2026 performance rates',
   },
   {
     to: '/book',
     slug: 'book',
-    eyebrow: 'Your date',
+    eyebrow: 'Enquiry',
     label: 'Book DJ RHUE',
-    copy: 'Start a booking',
+    copy: 'Request a booking',
     image: '/photos/hero-black-gold.jpg',
   },
 ]
@@ -129,16 +128,16 @@ export function HomePage() {
               transition={motionTransition({ duration: 0.7 })}
             >
               <p className="home-kicker">
-                <span>01</span> On the bill
+                <span>01</span> Collaborations
               </p>
               <div>
                 <h2 id="home-collab-title">
-                  Playing with
-                  <span>artists.</span>
+                  Artist
+                  <span>collaborations.</span>
                 </h2>
                 <p>
-                  Not just solo booth work — shared stages, live collaborations and
-                  rooms where the energy goes both ways.
+                  Shared stages and live collaborations — including festival sets,
+                  club nights and percussion performances.
                 </p>
               </div>
             </motion.header>
@@ -183,8 +182,8 @@ export function HomePage() {
                 </h2>
               </div>
               <p className="home-proof__intro">
-                Carnival stages, radio sessions, artist collaborations and
-                international sets. The names below are the record.
+                Selected credits across carnival, radio, clubs and international
+                bookings in the UK and Malta.
               </p>
             </motion.header>
           </div>
@@ -293,8 +292,8 @@ export function HomePage() {
                   <span>nights.</span>
                 </h2>
                 <p>
-                  Club 77, Surfside, Qube and Manoel Island — international rooms,
-                  live percussion and peak-time pressure.
+                  International appearances at Club 77, Surfside, Qube and Manoel
+                  Island.
                 </p>
               </div>
             </motion.header>
@@ -327,11 +326,11 @@ export function HomePage() {
               transition={motionTransition({ duration: 0.65 })}
             >
               <p className="home-kicker">
-                <span>04</span> Pick your lane
+                <span>04</span> Explore
               </p>
               <div>
-                <h2 id="home-explore-title">Enter the set.</h2>
-                <p>Listen, look around, get the details or lock in a date.</p>
+                <h2 id="home-explore-title">Next steps.</h2>
+                <p>Listen to mixes, view media, check rates or send a booking enquiry.</p>
               </div>
             </motion.header>
 
@@ -368,7 +367,6 @@ export function HomePage() {
           </div>
         </section>
 
-        <InstallApp />
       </div>
     </main>
   )

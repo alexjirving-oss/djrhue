@@ -143,12 +143,11 @@ export function Gallery() {
           transition={motionTransition({ duration: 0.7 })}
         >
           <div>
-            <p className="eyebrow">On Stage</p>
-            <h2 className="section-title">Live in the booth</h2>
+            <p className="eyebrow">Media</p>
+            <h2 className="section-title">Gallery</h2>
           </div>
           <p className="section-copy">
-            Live nights, Malta stages, artist collaborations and press frames.
-            Tap any photo to view full size.
+            Live performance, Malta bookings, collaborations and press photography.
           </p>
         </motion.div>
       </div>

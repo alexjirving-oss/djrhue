@@ -15,16 +15,16 @@ export function Hero() {
           className="hero-brand"
           src="/brand/logo.png"
           alt="DJ RHUE"
-          initial={{ opacity: 0, y: 28, scale: 0.96 }}
-          animate={{ opacity: 1, y: 0, scale: 1 }}
-          transition={motionTransition({ duration: 1, ease: [0.22, 1, 0.36, 1] })}
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={motionTransition({ duration: 0.85, ease: [0.22, 1, 0.36, 1] })}
         />
 
         <motion.h1
           className="hero-h1"
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={motionTransition({ duration: 0.9, delay: 0.08, ease: [0.22, 1, 0.36, 1] })}
+          transition={motionTransition({ duration: 0.8, delay: 0.06, ease: [0.22, 1, 0.36, 1] })}
         >
           <span className="hero-h1-name">DJ RHUE</span>
           <span className="hero-h1-meta">
@@ -34,51 +34,43 @@ export function Hero() {
 
         <motion.h2
           className="hero-tagline"
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: 22 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={motionTransition({ duration: 1, delay: 0.1, ease: [0.22, 1, 0.36, 1] })}
+          transition={motionTransition({ duration: 0.9, delay: 0.1, ease: [0.22, 1, 0.36, 1] })}
         >
-          Caribbean heat.
+          Caribbean &amp; Urban DJ
           <br />
-          Artist stages.
+          for clubs, festivals
           <br />
-          Peak nights.
+          and private events.
         </motion.h2>
 
         <motion.p
           className="hero-lead"
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={motionTransition({ duration: 0.9, delay: 0.22, ease: [0.22, 1, 0.36, 1] })}
+          transition={motionTransition({ duration: 0.8, delay: 0.18, ease: [0.22, 1, 0.36, 1] })}
         >
-          High-energy Caribbean &amp; Urban sets across the UK and Malta — with
-          artist collaborations, live percussion and rooms that came to move.
+          Professional bookings across the UK and Malta — including artist
+          collaborations, live percussion and radio sessions.
         </motion.p>
 
         <motion.div
           className="hero-actions"
-          initial={{ opacity: 0, y: 18 }}
+          initial={{ opacity: 0, y: 14 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={motionTransition({ duration: 0.85, delay: 0.34, ease: [0.22, 1, 0.36, 1] })}
+          transition={motionTransition({ duration: 0.75, delay: 0.28, ease: [0.22, 1, 0.36, 1] })}
         >
           <Link className="btn btn-primary" to="/book">
             Book DJ RHUE
-            <span className="hero-eq" aria-hidden="true">
-              <i />
-              <i />
-              <i />
-              <i />
-              <i />
-            </span>
           </Link>
           <Link className="btn btn-ghost" to="/listen">
             Listen
           </Link>
+          <a className="btn btn-ghost" href="/docs/DJ_RHUE_EPK_2026.1.pdf" target="_blank" rel="noreferrer">
+            Download EPK
+          </a>
         </motion.div>
-      </div>
-
-      <div className="hero-scroll" aria-hidden="true">
-        <span>Scroll</span>
       </div>
     </section>
   )

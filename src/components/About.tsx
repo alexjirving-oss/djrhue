@@ -40,7 +40,7 @@ export function About() {
           transition={motionTransition({ duration: 0.8, ease: [0.22, 1, 0.36, 1] })}
         >
           <p className="eyebrow">About DJ RHUE</p>
-          <h2 className="section-title">Built for crowds that came to move</h2>
+          <h2 className="section-title">Caribbean &amp; Urban DJ</h2>
           <div className="gold-rule" />
           <p className="section-copy">
             DJ RHUE is a Bristol-based Caribbean &amp; Urban DJ performing across
