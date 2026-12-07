@@ -70,7 +70,7 @@ export function Nav() {
           <li>
             <a
               className="btn btn-ghost nav-epk"
-              href="/docs/DJ_RHUE_EPK_2026.pdf"
+              href="/docs/DJ_RHUE_EPK_2026.1.pdf"
               target="_blank"
               rel="noreferrer"
               onClick={() => setOpen(false)}

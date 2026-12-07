@@ -20,7 +20,7 @@ export function Footer() {
             <Link to="/room">The Room</Link>
             <Link to="/rates">Rates</Link>
             <Link to="/terms">Terms</Link>
-            <a href="/docs/DJ_RHUE_EPK_2026.pdf" target="_blank" rel="noreferrer">
+            <a href="/docs/DJ_RHUE_EPK_2026.1.pdf" target="_blank" rel="noreferrer">
               EPK
             </a>
             <a href="/docs/DJ_RHUE_Rates_2026.pdf" target="_blank" rel="noreferrer">

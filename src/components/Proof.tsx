@@ -106,7 +106,7 @@ export function Proof() {
           </div>
           <a
             className="btn btn-primary"
-            href="/docs/DJ_RHUE_EPK_2026.pdf"
+            href="/docs/DJ_RHUE_EPK_2026.1.pdf"
             target="_blank"
             rel="noreferrer"
           >

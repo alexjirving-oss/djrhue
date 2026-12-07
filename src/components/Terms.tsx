@@ -34,7 +34,7 @@ const docs = [
   {
     title: 'Electronic press kit',
     copy: 'Bio, services, career highlights and why-book notes for promoters and press.',
-    href: '/docs/DJ_RHUE_EPK_2026.pdf',
+    href: '/docs/DJ_RHUE_EPK_2026.1.pdf',
   },
 ]
 
