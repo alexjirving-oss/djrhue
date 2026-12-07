@@ -50,10 +50,6 @@
   filter: drop-shadow(0 4px 18px rgba(246, 198, 74, 0.25));
 }
 
-.nav--hero-logo {
-  /* Keep header height; logo lives on the page until scroll. */
-}
-
 .nav-links {
   display: flex;
   align-items: center;
