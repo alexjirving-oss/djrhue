@@ -27,10 +27,20 @@ export function Nav() {
     setOpen(false)
   }, [location.pathname])
 
+  const showNavLogo = notHome || scrolled
+
   return (
-    <header className={`nav${scrolled || notHome ? ' scrolled' : ''}`}>
+    <header
+      className={`nav${scrolled || notHome ? ' scrolled' : ''}${
+        !showNavLogo ? ' nav--hero-logo' : ''
+      }`}
+    >
       <div className="container nav-inner">
-        <Link to="/" aria-label="DJ RHUE home">
+        <Link
+          to="/"
+          aria-label="DJ RHUE home"
+          className={`nav-brand${showNavLogo ? ' is-visible' : ''}`}
+        >
           <img className="nav-logo" src="/brand/logo.png" alt="DJ RHUE" />
         </Link>
 

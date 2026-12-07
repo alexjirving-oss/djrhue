@@ -22,8 +22,27 @@
   gap: 1rem;
 }
 
-.nav-logo {
+.nav-brand {
+  position: relative;
+  z-index: 1;
+  display: block;
+  line-height: 0;
+  flex-shrink: 0;
   width: clamp(3.2rem, 7vw, 4rem);
+  max-height: 3.25rem;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.35s var(--ease);
+}
+
+.nav-brand.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.nav-logo {
+  width: 100%;
   height: auto;
   max-height: 3.15rem;
   object-fit: contain;
@@ -31,13 +50,8 @@
   filter: drop-shadow(0 4px 18px rgba(246, 198, 74, 0.25));
 }
 
-.nav-inner > a {
-  position: relative;
-  z-index: 1;
-  line-height: 0;
-  flex-shrink: 0;
-  max-height: 3.25rem;
-  overflow: hidden;
+.nav--hero-logo {
+  /* Keep header height; logo lives on the page until scroll. */
 }
 
 .nav-links {
@@ -188,6 +202,8 @@
   height: auto;
   margin-bottom: 1.5rem;
   filter: drop-shadow(0 8px 28px rgba(0, 0, 0, 0.45));
+  will-change: transform;
+  transform-origin: left top;
 }
 
 .hero-h1 {
