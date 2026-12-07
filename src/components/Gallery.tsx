@@ -2,111 +2,120 @@ import { useCallback, useEffect, useState } from 'react'
 import { motion } from 'framer-motion'
 import { motionTransition, viewportOnce } from '../lib/motion'
 
-const shots = [
+type Shot = {
+  src: string
+  alt: string
+  wide?: boolean
+  group: 'live' | 'malta' | 'artists' | 'press'
+}
+
+const shots: Shot[] = [
   {
     src: '/photos/perf-club.jpg',
     alt: 'DJ RHUE live club performance — professional weekend photographer set',
-    wide: false,
-  },
-  {
-    src: '/photos/perf-surfside.jpg',
-    alt: 'DJ RHUE at Surfside Malta with live percussion — international beach club set',
-    wide: false,
-  },
-  {
-    src: '/photos/perf-club77.jpg',
-    alt: 'DJ RHUE performing at Club 77 Malta — international club booking',
-    wide: false,
-  },
-  {
-    src: '/photos/perf-qube.jpg',
-    alt: 'DJ RHUE at Qube Malta — international Afrobeats and Dancehall set',
-    wide: true,
-  },
-  {
-    src: '/photos/perf-four-aces.jpg',
-    alt: 'DJ RHUE live performance at Four Aces — club booth energy',
-    wide: false,
-  },
-  {
-    src: '/photos/perf-radio.jpg',
-    alt: 'DJ RHUE radio session performance — guest mix and studio energy',
-    wide: false,
-  },
-  {
-    src: '/photos/press-front-action.jpg',
-    alt: 'DJ RHUE press action shot on the decks — Caribbean and Urban DJ',
-    wide: false,
-  },
-  {
-    src: '/photos/press-side-shot.jpg',
-    alt: 'DJ RHUE side press portrait — Bristol Caribbean and Urban DJ',
-    wide: false,
-  },
-  {
-    src: '/photos/perf-trinidad.jpg',
-    alt: 'DJ RHUE on the decks at St Paul\'s Carnival Bristol — Trinidad & Tobago flag, outdoor carnival stage',
-    wide: false,
-  },
-  {
-    src: '/photos/perf-malta.jpg',
-    alt: 'DJ RHUE performing Afrobeats and Dancehall at a packed club night in Malta — international DJ booking',
-    wide: false,
-  },
-  {
-    src: '/photos/perf-enzo.jpg',
-    alt: 'DJ RHUE with Enzo at a live Bristol club event — peak-time urban and Caribbean set',
-    wide: false,
+    group: 'live',
   },
   {
     src: '/photos/perf-cdj.jpg',
-    alt: 'DJ RHUE mixing on Pioneer CDJ-3000s at a Bristol club — professional club DJ performance',
+    alt: 'DJ RHUE mixing on Pioneer CDJ-3000s at a Bristol club',
     wide: true,
-  },
-  {
-    src: '/photos/perf-bunjy.jpg',
-    alt: 'DJ RHUE outdoor festival set with DJ Bunjy — Bristol carnival and summer stage energy',
-    wide: false,
-  },
-  {
-    src: '/photos/hero-black-gold.jpg',
-    alt: 'DJ RHUE at a black-and-gold themed private event — corporate and celebration DJ hire Bristol',
-    wide: true,
-  },
-  {
-    src: '/photos/setup-outdoor-day.jpg',
-    alt: 'Branded outdoor DJ booth with full PA system — day festival and carnival setup, Bristol',
-    wide: false,
-  },
-  {
-    src: '/photos/setup-outdoor-dusk.jpg',
-    alt: 'Branded outdoor DJ booth at dusk — carnival and festival evening setup with lighting',
-    wide: false,
-  },
-  {
-    src: '/photos/perf-manoel.jpg',
-    alt: 'DJ RHUE performing at Manoel Island Malta — filmed international session with harbour backdrop',
-    wide: true,
-  },
-  {
-    src: '/photos/press-gun.jpg',
-    alt: 'DJ RHUE press portrait — Bristol Caribbean and urban DJ for clubs and radio',
-    wide: false,
+    group: 'live',
   },
   {
     src: '/photos/perf-white-close.jpg',
-    alt: 'DJ RHUE close-up mixing a live Afrobeats and Dancehall set — club booth performance',
-    wide: false,
+    alt: 'DJ RHUE close-up mixing a live Afrobeats and Dancehall set',
+    group: 'live',
+  },
+  {
+    src: '/photos/perf-four-aces.jpg',
+    alt: 'DJ RHUE live performance at Four Aces',
+    group: 'live',
+  },
+  {
+    src: '/photos/perf-radio.jpg',
+    alt: 'DJ RHUE radio session performance',
+    group: 'live',
+  },
+  {
+    src: '/photos/hero-black-gold.jpg',
+    alt: 'DJ RHUE at a black-and-gold themed private event',
+    wide: true,
+    group: 'live',
+  },
+  {
+    src: '/photos/perf-club77.jpg',
+    alt: 'DJ RHUE performing at Club 77 Malta',
+    group: 'malta',
+  },
+  {
+    src: '/photos/perf-surfside.jpg',
+    alt: 'DJ RHUE at Surfside Malta with live percussion',
+    wide: true,
+    group: 'malta',
+  },
+  {
+    src: '/photos/perf-qube.jpg',
+    alt: 'DJ RHUE at Qube Malta',
+    group: 'malta',
+  },
+  {
+    src: '/photos/perf-manoel.jpg',
+    alt: 'DJ RHUE performing at Manoel Island Malta',
+    wide: true,
+    group: 'malta',
+  },
+  {
+    src: '/photos/perf-malta.jpg',
+    alt: 'DJ RHUE performing at a packed club night in Malta',
+    group: 'malta',
+  },
+  {
+    src: '/photos/perf-bunjy.jpg',
+    alt: 'DJ RHUE outdoor festival set with DJ Bunjy',
+    group: 'artists',
+  },
+  {
+    src: '/photos/perf-enzo.jpg',
+    alt: 'DJ RHUE with Enzo at a live Bristol club event',
+    group: 'artists',
+  },
+  {
+    src: '/photos/perf-trinidad.jpg',
+    alt: "DJ RHUE on the decks at St Paul's Carnival Bristol",
+    group: 'artists',
+  },
+  {
+    src: '/photos/press-front-action.jpg',
+    alt: 'DJ RHUE press action shot on the decks',
+    group: 'press',
+  },
+  {
+    src: '/photos/press-side-shot.jpg',
+    alt: 'DJ RHUE side press portrait',
+    group: 'press',
   },
   {
     src: '/photos/press-full-body.jpg',
-    alt: 'DJ RHUE full-body press portrait — Bristol Caribbean and Urban DJ',
-    wide: false,
+    alt: 'DJ RHUE full-body press portrait',
+    group: 'press',
   },
+  {
+    src: '/photos/press-gun.jpg',
+    alt: 'DJ RHUE press portrait',
+    group: 'press',
+  },
+]
+
+const groups: { id: Shot['group']; label: string; copy: string }[] = [
+  { id: 'live', label: 'Live', copy: 'Booth heat from clubs, radio and private nights.' },
+  { id: 'malta', label: 'Malta', copy: 'International rooms — Club 77, Surfside, Qube, Manoel Island.' },
+  { id: 'artists', label: 'With artists', copy: 'Shared stages, carnival sets and live collaborations.' },
+  { id: 'press', label: 'Press', copy: 'Portraits and action frames for promoters and press.' },
 ]
 
 export function Gallery() {
   const [active, setActive] = useState<number | null>(null)
+  const flat = groups.flatMap((group) => shots.filter((shot) => shot.group === group.id))
 
   const close = useCallback(() => setActive(null), [])
 
@@ -138,52 +147,66 @@ export function Gallery() {
             <h2 className="section-title">Live in the booth</h2>
           </div>
           <p className="section-copy">
-            Live moments from clubs, carnivals, fashion events, radio sessions
-            and international bookings. Tap any photo to view full size.
+            Live nights, Malta stages, artist collaborations and press frames.
+            Tap any photo to view full size.
           </p>
         </motion.div>
       </div>
 
-      <div className="gallery-mosaic">
-        {shots.map((shot, i) => (
-          <motion.figure
-            key={shot.src}
-            className={shot.wide ? 'wide' : ''}
-            initial={{ opacity: 0, y: 18 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={viewportOnce(0.15)}
-            transition={motionTransition({ duration: 0.55, delay: (i % 4) * 0.04 })}
-          >
-            <button
-              type="button"
-              className="gallery-trigger"
-              onClick={() => setActive(i)}
-              aria-label={`View: ${shot.alt}`}
-            >
-              <img src={shot.src} alt={shot.alt} loading="lazy" />
-              <figcaption>{shot.alt}</figcaption>
-            </button>
-          </motion.figure>
-        ))}
-      </div>
+      {groups.map((group) => {
+        const groupShots = shots.filter((shot) => shot.group === group.id)
+        return (
+          <div className="gallery-block" key={group.id}>
+            <div className="container gallery-block__head">
+              <h3>{group.label}</h3>
+              <p>{group.copy}</p>
+            </div>
+            <div className="gallery-mosaic">
+              {groupShots.map((shot) => {
+                const globalIndex = flat.findIndex((item) => item.src === shot.src)
+                return (
+                  <motion.figure
+                    key={shot.src}
+                    className={shot.wide ? 'wide' : ''}
+                    initial={{ opacity: 0, y: 18 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={viewportOnce(0.15)}
+                    transition={motionTransition({ duration: 0.55 })}
+                  >
+                    <button
+                      type="button"
+                      className="gallery-trigger"
+                      onClick={() => setActive(globalIndex)}
+                      aria-label={`View: ${shot.alt}`}
+                    >
+                      <img src={shot.src} alt={shot.alt} loading="lazy" />
+                      <figcaption>{shot.alt}</figcaption>
+                    </button>
+                  </motion.figure>
+                )
+              })}
+            </div>
+          </div>
+        )
+      })}
 
       {active !== null && (
         <div
           className="lightbox"
           role="dialog"
           aria-modal="true"
-          aria-label={shots[active].alt}
+          aria-label={flat[active].alt}
           onClick={close}
         >
           <button type="button" className="lightbox-close" onClick={close} aria-label="Close">
             ×
           </button>
           <img
-            src={shots[active].src}
-            alt={shots[active].alt}
+            src={flat[active].src}
+            alt={flat[active].alt}
             onClick={(e) => e.stopPropagation()}
           />
-          <p className="lightbox-caption">{shots[active].alt}</p>
+          <p className="lightbox-caption">{flat[active].alt}</p>
         </div>
       )}
     </section>

@@ -17,7 +17,9 @@ export function Footer() {
           <SocialLinks className="footer-social" />
           <div className="footer-links">
             <Link to="/listen">Listen</Link>
+            <Link to="/gallery">Gallery</Link>
             <Link to="/room">The Room</Link>
+            <Link to="/faq">FAQ</Link>
             <Link to="/rates">Rates</Link>
             <Link to="/terms">Terms</Link>
             <a href="/docs/DJ_RHUE_EPK_2026.1.pdf" target="_blank" rel="noreferrer">

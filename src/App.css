@@ -163,8 +163,8 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 22%;
-  transform: scale(1.04);
+  object-position: center 18%;
+  transform: scale(1.06);
   animation: heroDrift 18s var(--ease) infinite alternate;
 }
 
@@ -380,7 +380,15 @@
 .about-seo {
   margin-top: 0.85rem;
   font-size: 0.95rem;
-  color: rgba(245, 245, 245, 0.78);
+  color: rgba(245, 245, 245, 0.86);
+}
+
+.about .section-copy {
+  color: rgba(245, 245, 245, 0.9);
+}
+
+.about .section-title {
+  color: var(--white);
 }
 
 .about-highlights {
@@ -644,6 +652,33 @@
 .gallery-intro .section-copy {
   margin: 0;
   max-width: 24rem;
+}
+
+.gallery-block {
+  margin-top: clamp(2.25rem, 5vw, 3.75rem);
+}
+
+.gallery-block__head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.5rem;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 0.85rem;
+  width: min(1120px, calc(100% - 2.5rem));
+  margin-inline: auto;
+}
+
+.gallery-block__head h3 {
+  font-size: clamp(1.55rem, 3.4vw, 2.3rem);
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+}
+
+.gallery-block__head p {
+  max-width: 28rem;
+  color: rgba(245, 245, 245, 0.72);
+  font-size: 0.95rem;
 }
 
 .gallery-mosaic {

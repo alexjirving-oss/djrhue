@@ -19,6 +19,50 @@ const credits = [
   { name: 'UK clubs & festivals', detail: 'Live sets' },
 ]
 
+const collaborators = [
+  {
+    name: 'DJ Bunjy',
+    detail: 'Festival & carnival stages',
+    image: '/photos/perf-bunjy.jpg',
+    alt: 'DJ RHUE outdoor festival set with DJ Bunjy',
+  },
+  {
+    name: 'Enzo',
+    detail: 'Live Bristol club nights',
+    image: '/photos/perf-enzo.jpg',
+    alt: 'DJ RHUE with Enzo at a live Bristol club event',
+  },
+  {
+    name: 'Live percussion',
+    detail: 'Surfside · Malta',
+    image: '/photos/perf-surfside.jpg',
+    alt: 'DJ RHUE at Surfside Malta with live percussion',
+  },
+]
+
+const maltaStages = [
+  {
+    name: 'Club 77',
+    image: '/photos/perf-club77.jpg',
+    alt: 'DJ RHUE performing at Club 77 Malta',
+  },
+  {
+    name: 'Surfside',
+    image: '/photos/perf-surfside.jpg',
+    alt: 'DJ RHUE at Surfside Malta with live percussion',
+  },
+  {
+    name: 'Qube',
+    image: '/photos/perf-qube.jpg',
+    alt: 'DJ RHUE at Qube Malta',
+  },
+  {
+    name: 'Manoel Island',
+    image: '/photos/perf-manoel.jpg',
+    alt: 'DJ RHUE performing at Manoel Island Malta',
+  },
+]
+
 const destinations = [
   {
     to: '/listen',
@@ -34,7 +78,7 @@ const destinations = [
     eyebrow: 'The frames',
     label: 'Gallery',
     copy: 'Live photos from the floor',
-    image: '/photos/perf-surfside.jpg',
+    image: '/photos/perf-club.jpg',
   },
   {
     to: '/services',
@@ -45,19 +89,12 @@ const destinations = [
     image: '/photos/setup-outdoor-dusk.jpg',
   },
   {
-    to: '/room',
-    slug: 'room',
-    eyebrow: 'Go deeper',
-    label: 'The Room',
-    copy: 'Guides, FAQs, tips and Q&A',
-  },
-  {
     to: '/about',
     slug: 'about',
     eyebrow: 'Behind the decks',
     label: 'About',
     copy: 'Meet DJ RHUE',
-    image: '/photos/press-front-action.jpg',
+    image: '/photos/press-side-shot.jpg',
   },
   {
     to: '/rates',
@@ -82,7 +119,50 @@ export function HomePage() {
       <Hero />
 
       <div className="home-post-hero">
-        <InstallApp />
+        <section className="home-collab" aria-labelledby="home-collab-title">
+          <div className="container">
+            <motion.header
+              className="home-collab__header"
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={viewportOnce(0.25)}
+              transition={motionTransition({ duration: 0.7 })}
+            >
+              <p className="home-kicker">
+                <span>01</span> On the bill
+              </p>
+              <div>
+                <h2 id="home-collab-title">
+                  Playing with
+                  <span>artists.</span>
+                </h2>
+                <p>
+                  Not just solo booth work — shared stages, live collaborations and
+                  rooms where the energy goes both ways.
+                </p>
+              </div>
+            </motion.header>
+
+            <div className="home-collab__grid">
+              {collaborators.map((person, index) => (
+                <motion.figure
+                  key={person.name}
+                  className="home-collab__card"
+                  initial={{ opacity: 0, y: 22 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={viewportOnce(0.15)}
+                  transition={motionTransition({ duration: 0.65, delay: index * 0.08 })}
+                >
+                  <img src={person.image} alt={person.alt} loading="lazy" />
+                  <figcaption>
+                    <strong>{person.name}</strong>
+                    <span>{person.detail}</span>
+                  </figcaption>
+                </motion.figure>
+              ))}
+            </div>
+          </div>
+        </section>
 
         <section className="home-proof" id="proof" aria-labelledby="home-proof-title">
           <div className="container">
@@ -95,7 +175,7 @@ export function HomePage() {
             >
               <div>
                 <p className="home-kicker">
-                  <span>01</span> On record
+                  <span>02</span> On record
                 </p>
                 <h2 id="home-proof-title">
                   Bristol
@@ -103,8 +183,8 @@ export function HomePage() {
                 </h2>
               </div>
               <p className="home-proof__intro">
-                Carnival stages, radio sessions and international sets. The names below are the
-                record — no filler.
+                Carnival stages, radio sessions, artist collaborations and
+                international sets. The names below are the record.
               </p>
             </motion.header>
           </div>
@@ -192,24 +272,48 @@ export function HomePage() {
                 })}
               </ol>
             </motion.div>
+          </div>
+        </section>
 
-            <motion.figure
-              className="home-proof__malta"
-              initial={{ opacity: 0, y: 20 }}
+        <section className="home-malta" aria-labelledby="home-malta-title">
+          <div className="container">
+            <motion.header
+              className="home-malta__header"
+              initial={{ opacity: 0, y: 24 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={viewportOnce(0.15)}
-              transition={motionTransition({ duration: 0.65, delay: 0.12 })}
+              viewport={viewportOnce(0.2)}
+              transition={motionTransition({ duration: 0.7 })}
             >
-              <img
-                src="/photos/perf-surfside.jpg"
-                alt="DJ RHUE performing at Surfside Malta with live percussion"
-                loading="lazy"
-              />
-              <figcaption>
-                <span>International sessions</span>
-                <strong>Surfside · Malta</strong>
-              </figcaption>
-            </motion.figure>
+              <p className="home-kicker">
+                <span>03</span> International
+              </p>
+              <div>
+                <h2 id="home-malta-title">
+                  Malta
+                  <span>nights.</span>
+                </h2>
+                <p>
+                  Club 77, Surfside, Qube and Manoel Island — international rooms,
+                  live percussion and peak-time pressure.
+                </p>
+              </div>
+            </motion.header>
+
+            <div className="home-malta__grid">
+              {maltaStages.map((stage, index) => (
+                <motion.figure
+                  key={stage.name}
+                  className={`home-malta__shot${index === 0 ? ' home-malta__shot--lead' : ''}`}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={viewportOnce(0.12)}
+                  transition={motionTransition({ duration: 0.6, delay: index * 0.06 })}
+                >
+                  <img src={stage.image} alt={stage.alt} loading="lazy" />
+                  <figcaption>{stage.name}</figcaption>
+                </motion.figure>
+              ))}
+            </div>
           </div>
         </section>
 
@@ -223,7 +327,7 @@ export function HomePage() {
               transition={motionTransition({ duration: 0.65 })}
             >
               <p className="home-kicker">
-                <span>02</span> Pick your lane
+                <span>04</span> Pick your lane
               </p>
               <div>
                 <h2 id="home-explore-title">Enter the set.</h2>
@@ -263,6 +367,8 @@ export function HomePage() {
             </div>
           </div>
         </section>
+
+        <InstallApp />
       </div>
     </main>
   )

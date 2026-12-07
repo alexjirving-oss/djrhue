@@ -9,6 +9,14 @@ const credits = [
     detail: 'Performer — Bristol',
   },
   {
+    venue: 'Artist collaborations',
+    detail: 'Shared stages & live performances',
+  },
+  {
+    venue: 'Live percussion',
+    detail: 'Collaborations on international sets',
+  },
+  {
     venue: 'SWU.FM',
     detail: 'Guest DJ & radio sessions',
     href: MIXCLOUD,
@@ -57,11 +65,11 @@ export function Proof() {
           <p className="eyebrow">Proof</p>
           <h2 className="section-title">Stages & airtime</h2>
           <p className="section-copy">
-            DJ RHUE has performed at St Paul&apos;s Carnival in Bristol, guest
-            sessions on SWU.FM, Rinse FM and Laid Blak Radio, and international
-            appearances in Malta including Club 77, Surfside, Qube and Manoel
-            Island. Bookings span UK clubs, festivals and private events across
-            Bristol, London and nationwide.
+            DJ RHUE has performed at St Paul&apos;s Carnival in Bristol, played
+            with artists and live percussionists, taken guest sessions on
+            SWU.FM, Rinse FM and Laid Blak Radio, and hit international rooms in
+            Malta including Club 77, Surfside, Qube and Manoel Island. Bookings
+            span UK clubs, festivals and private events nationwide.
           </p>
         </motion.div>
 

@@ -20,7 +20,7 @@ const reasons = [
   {
     n: '04',
     title: 'UK & International Experience',
-    copy: 'Bristol bookings, radio appearances and international performances in Malta — with a growing network across both scenes.',
+    copy: 'Bristol bookings, artist collaborations, radio appearances and international performances in Malta — with a growing network across both scenes.',
   },
 ]
 

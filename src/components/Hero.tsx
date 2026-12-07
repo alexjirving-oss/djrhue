@@ -6,7 +6,7 @@ export function Hero() {
   return (
     <section className="hero" id="top">
       <div className="hero-media" aria-hidden="true">
-        <img src="/photos/perf-white.jpg" alt="" fetchPriority="high" />
+        <img src="/photos/perf-club.jpg" alt="" fetchPriority="high" />
       </div>
       <div className="hero-veil" aria-hidden="true" />
 
@@ -28,7 +28,7 @@ export function Hero() {
         >
           <span className="hero-h1-name">DJ RHUE</span>
           <span className="hero-h1-meta">
-            Bristol · Afrobeats · Dancehall · Amapiano · Reggae
+            Bristol · Malta · Afrobeats · Dancehall · Amapiano · Reggae
           </span>
         </motion.h1>
 
@@ -40,7 +40,9 @@ export function Hero() {
         >
           Caribbean heat.
           <br />
-          Urban nights.
+          Artist stages.
+          <br />
+          Peak nights.
         </motion.h2>
 
         <motion.p
@@ -49,7 +51,8 @@ export function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={motionTransition({ duration: 0.9, delay: 0.22, ease: [0.22, 1, 0.36, 1] })}
         >
-          Afrobeats · Dancehall · Amapiano · Reggae — Bristol, United Kingdom &amp; Malta.
+          High-energy Caribbean &amp; Urban sets across the UK and Malta — with
+          artist collaborations, live percussion and rooms that came to move.
         </motion.p>
 
         <motion.div
@@ -61,14 +64,15 @@ export function Hero() {
           <Link className="btn btn-primary" to="/book">
             Book DJ RHUE
             <span className="hero-eq" aria-hidden="true">
-              <i /><i /><i /><i /><i />
+              <i />
+              <i />
+              <i />
+              <i />
+              <i />
             </span>
           </Link>
           <Link className="btn btn-ghost" to="/listen">
-            Listen to mixes
-          </Link>
-          <Link className="btn btn-ghost" to="/room">
-            The Room
+            Listen
           </Link>
         </motion.div>
       </div>

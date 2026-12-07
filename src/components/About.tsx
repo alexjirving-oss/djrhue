@@ -13,8 +13,8 @@ export function About() {
           transition={motionTransition({ duration: 0.85, ease: [0.22, 1, 0.36, 1] })}
         >
           <img
-            src="/photos/press-front-action.jpg"
-            alt="DJ RHUE press action shot — Bristol Caribbean and Urban DJ"
+            src="/photos/press-side-shot.jpg"
+            alt="DJ RHUE press portrait — Bristol Caribbean and Urban DJ"
             loading="lazy"
           />
           <motion.figure
@@ -26,7 +26,7 @@ export function About() {
           >
             <img
               src="/photos/perf-club.jpg"
-              alt="DJ RHUE live club performance — weekend photographer set"
+              alt="DJ RHUE live club performance"
               loading="lazy"
             />
           </motion.figure>
@@ -45,22 +45,20 @@ export function About() {
           <p className="section-copy">
             DJ RHUE is a Bristol-based Caribbean &amp; Urban DJ performing across
             the UK and Malta. Specialising in Afrobeats, Dancehall, Amapiano,
-            Reggae, Hip Hop and R&amp;B, he is known for high-energy
-            performances, creative mixing and crowd-reading. His experience
-            spans international clubs, festivals, radio, live artist
-            performances and percussionist collaborations, delivering memorable
-            musical experiences tailored to every audience.
+            Reggae, Hip Hop and R&amp;B — high-energy sets, creative mixing and
+            crowd-reading for every room.
           </p>
+          <ul className="about-highlights">
+            <li>Artist collaborations and live performances</li>
+            <li>Live percussion collaborations</li>
+            <li>St Paul&apos;s Carnival · SWU.FM · Rinse FM</li>
+            <li>Club 77 · Surfside · Qube · Manoel Island</li>
+          </ul>
           <p className="section-copy about-seo">
-            He combines scratching, wordplay, creative transitions, exclusive
-            edits and artist drops for high-energy sets. Experience includes St
-            Paul&apos;s Carnival, SWU FM radio and international appearances at
-            Club 77, Surfside and Qube in Malta, plus performances alongside
-            artists and collaborations with live percussionists. Beyond the
-            booth, DJ RHUE releases mixtapes, curates genre-focused playlists
-            and produces event flyers, promotional videos and social content,
-            while developing themed events including his Old School vs New
-            School concept.
+            Scratching, wordplay, exclusive edits and artist drops keep sets
+            sharp from warm-up to peak time. Beyond the booth, DJ RHUE releases
+            mixtapes, builds promotional content and develops themed nights
+            including Old School vs New School.
           </p>
           <div className="about-meta">
             <span>Bristol, United Kingdom</span>
@@ -71,8 +69,8 @@ export function About() {
 
       <div className="about-strip" aria-hidden="true">
         <img src="/photos/perf-surfside.jpg" alt="" loading="lazy" />
-        <img src="/photos/perf-club77.jpg" alt="" loading="lazy" />
-        <img src="/photos/press-side-shot.jpg" alt="" loading="lazy" />
+        <img src="/photos/perf-bunjy.jpg" alt="" loading="lazy" />
+        <img src="/photos/perf-enzo.jpg" alt="" loading="lazy" />
       </div>
     </section>
   )

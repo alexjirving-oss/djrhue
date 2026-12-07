@@ -6,10 +6,7 @@ const links = [
   { to: '/about', label: 'About' },
   { to: '/gallery', label: 'Gallery' },
   { to: '/services', label: 'Services' },
-  { to: '/room', label: 'Room' },
-  { to: '/faq', label: 'FAQ' },
   { to: '/rates', label: 'Rates' },
-  { to: '/terms', label: 'Terms' },
 ]
 
 export function Nav() {
